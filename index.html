@@ -243,6 +243,109 @@
 .top-pill{white-space:normal;text-align:center}
 
 .question-exhibit img{display:block;max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+
+.connector-option {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.connector-face {
+  position: relative;
+  box-sizing: border-box;
+  width: 104px;
+  height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 auto;
+}
+.connector-face.lc, .connector-face.sc { gap: 4px; }
+.connector-face.lc > i, .connector-face.sc > i {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: #d3e6ee;
+  border: 2px solid #39616f;
+}
+.connector-face.lc > i {
+  width: 22px;
+  height: 29px;
+  border-radius: 3px;
+}
+.connector-face.lc > i::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  width: 12px;
+  height: 5px;
+  border-radius: 2px 2px 0 0;
+  background: #39616f;
+}
+.connector-face.sc > i {
+  width: 35px;
+  height: 35px;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 4px #a4c6d6;
+}
+.connector-face.lc > i::before, .connector-face.sc > i::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid #4b6170;
+  background: #f7fbff;
+}
+.connector-face.bnc > i {
+  position: absolute;
+  width: 49px;
+  height: 49px;
+  border-radius: 50%;
+  border: 2px solid #54636e;
+  background: #e6eaee;
+  box-shadow: inset 0 0 0 5px #adbac4, inset 0 0 0 8px #71818c;
+}
+.connector-face.bnc > i:last-child {
+  width: 9px;
+  height: 9px;
+  border: 1px solid #89632a;
+  background: #e8ba6e;
+  box-shadow: none;
+}
+.connector-face.rj45, .connector-face.phone {
+  height: 48px;
+  border-radius: 7px;
+  border: 2px solid #527883;
+  background: #e3f0f3;
+  box-shadow: inset 0 0 0 4px #c5dbe2;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 5px;
+  padding: 7px 8px;
+}
+.connector-face.rj45 { width: 104px; }
+.connector-face.phone { width: 76px; }
+.connector-contacts { display: flex; gap: 3px; }
+.connector-contacts i {
+  display: block;
+  width: 6px;
+  height: 15px;
+  border-radius: 2px;
+  border: 1px solid #886629;
+  background: #e7b650;
+}
+.connector-face.phone .connector-contacts i:is(:first-child,:last-child) {
+  border-color: #9ab0b9;
+  background: #c5d8df;
+}
+.connector-latch {
+  display: block;
+  width: 31px;
+  height: 7px;
+  border: 1px solid #527883;
+  border-radius: 2px;
+  background: #b7d2dc;
+}
 </style>
 
 </head>
@@ -8652,80 +8755,7 @@ window.CCNA_FINAL_BANK = {
   ],
   "verbatimTextChoices": true,
   "sourceURL": "https://ccnareponses.com/ccna-1-examen-final-itnv7-questions-et-reponses-francais/",
-  "excluded": [
-    {
-      "entry": 33,
-      "source": 33,
-      "title": "Associez les caractéristiques aux méthodes de transmission correspondantes. (Les options ne doivent pas être toutes utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 35,
-      "source": 35,
-      "title": "Associez les fonctionnalités aux catégories (Les propositions ne doivent pas être toutes utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 67,
-      "source": 67,
-      "title": "Quel connecteur est utilisé avec le câblage à paires torsadées dans un réseau local Ethernet?",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 80,
-      "source": 80,
-      "title": "Faites correspondre le champ d’en-tête avec la couche appropriée du modèle OSI. (Toutes les options ne doivent pas être utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 82,
-      "source": 82,
-      "title": "Associez les affirmations suivantes aux modèles de réseau correspondants. (Les options ne sont pas toutes utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 97,
-      "source": 97,
-      "title": "Associez les éléments ci-dessous aux types de topologie correspondants. (Les options ne sont pas toutes utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 113,
-      "source": 113,
-      "title": "Associez les descriptions aux mécanismes TCP correspondants. (Les options ne doivent pas être toutes utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 116,
-      "source": 116,
-      "title": "Associez les protocoles d’application aux protocoles de transport corrects.",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 117,
-      "source": 117,
-      "title": "Faire correspondre la fonction du pare-feu au type de protection contre les menaces qu’il fournit au réseau. (Les propositions ne doivent pas être toutes utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 127,
-      "source": 127,
-      "title": "Faites correspondre chaque type de champ de trame à sa fonction. (Les options ne sont pas toutes utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 135,
-      "source": 24,
-      "title": "Faites correspondre chaque élément au type de diagramme de topologie sur lequel il est généralement identifié. (Toutes les options ne sont pas utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    },
-    {
-      "entry": 138,
-      "source": 58,
-      "title": "Associez le type de menace à la cause. (Toutes les options ne sont pas utilisées.)",
-      "reason": "Les propositions ou associations figurent uniquement sur une capture absente du fichier fourni."
-    }
-  ],
+  "excluded": [],
   "questions": [
     {
       "id": "final001",
@@ -10085,6 +10115,156 @@ window.CCNA_FINAL_BANK = {
       ]
     },
     {
+      "id": "final033",
+      "entry": 33,
+      "source": 33,
+      "module": 7,
+      "topic": "Modes de commutation Ethernet",
+      "title": "Associez les caractéristiques aux méthodes de transmission correspondantes. (Les options ne doivent pas être toutes utilisées.)",
+      "explain": "Le mode store-and-forward permet la vérification de toute la trame. Le cut-through privilégie le délai de transfert.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Attend d’avoir reçu la trame complète"
+        },
+        {
+          "id": "r1",
+          "prompt": "Contrôle le CRC avant de relayer la trame"
+        },
+        {
+          "id": "r2",
+          "prompt": "Contrôle la taille de la trame avant de la relayer"
+        },
+        {
+          "id": "r3",
+          "prompt": "Bloque systématiquement les trames de diffusion"
+        },
+        {
+          "id": "r4",
+          "prompt": "Réduit le délai introduit par le commutateur"
+        },
+        {
+          "id": "r5",
+          "prompt": "Peut relayer une trame dont la réception n’est pas terminée"
+        },
+        {
+          "id": "r6",
+          "prompt": "Peut commencer à relayer dès que la MAC de destination est connue"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Store-and-forward"
+        },
+        {
+          "id": "c1",
+          "text": "Sans correspondance"
+        },
+        {
+          "id": "c2",
+          "text": "Cut-through"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Attend d’avoir reçu la trame complète → Store-and-forward"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Attend d’avoir reçu la trame complète → Sans correspondance"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Attend d’avoir reçu la trame complète → Cut-through"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Contrôle le CRC avant de relayer la trame → Store-and-forward"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Contrôle le CRC avant de relayer la trame → Sans correspondance"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Contrôle le CRC avant de relayer la trame → Cut-through"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Contrôle la taille de la trame avant de la relayer → Store-and-forward"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Contrôle la taille de la trame avant de la relayer → Sans correspondance"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Contrôle la taille de la trame avant de la relayer → Cut-through"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Bloque systématiquement les trames de diffusion → Store-and-forward"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Bloque systématiquement les trames de diffusion → Sans correspondance"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Bloque systématiquement les trames de diffusion → Cut-through"
+        },
+        {
+          "id": "r4=c0",
+          "text": "Réduit le délai introduit par le commutateur → Store-and-forward"
+        },
+        {
+          "id": "r4=c1",
+          "text": "Réduit le délai introduit par le commutateur → Sans correspondance"
+        },
+        {
+          "id": "r4=c2",
+          "text": "Réduit le délai introduit par le commutateur → Cut-through"
+        },
+        {
+          "id": "r5=c0",
+          "text": "Peut relayer une trame dont la réception n’est pas terminée → Store-and-forward"
+        },
+        {
+          "id": "r5=c1",
+          "text": "Peut relayer une trame dont la réception n’est pas terminée → Sans correspondance"
+        },
+        {
+          "id": "r5=c2",
+          "text": "Peut relayer une trame dont la réception n’est pas terminée → Cut-through"
+        },
+        {
+          "id": "r6=c0",
+          "text": "Peut commencer à relayer dès que la MAC de destination est connue → Store-and-forward"
+        },
+        {
+          "id": "r6=c1",
+          "text": "Peut commencer à relayer dès que la MAC de destination est connue → Sans correspondance"
+        },
+        {
+          "id": "r6=c2",
+          "text": "Peut commencer à relayer dès que la MAC de destination est connue → Cut-through"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c0",
+        "r2=c0",
+        "r3=c1",
+        "r4=c2",
+        "r5=c2",
+        "r6=c2"
+      ],
+      "note": "Choisis « Sans correspondance » pour une proposition à écarter."
+    },
+    {
       "id": "final034",
       "entry": 34,
       "source": 34,
@@ -10118,6 +10298,156 @@ window.CCNA_FINAL_BANK = {
         "3",
         "4"
       ]
+    },
+    {
+      "id": "final035",
+      "entry": 35,
+      "source": 35,
+      "module": 8,
+      "topic": "Adressage IP et MAC",
+      "title": "Associez les fonctionnalités aux catégories (Les propositions ne doivent pas être toutes utilisées.)",
+      "explain": "Une adresse IP identifie une interface dans un réseau logique. Les adresses MAC servent à acheminer les trames sur un lien.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Figure dans le paquet de couche 3"
+        },
+        {
+          "id": "r1",
+          "prompt": "Figure dans la trame Ethernet de couche 2"
+        },
+        {
+          "id": "r2",
+          "prompt": "Comprend un identifiant d’organisation (OUI) pour une adresse Ethernet attribuée par un fabricant"
+        },
+        {
+          "id": "r3",
+          "prompt": "Se lit comme un préfixe réseau suivi d’une partie hôte ou interface"
+        },
+        {
+          "id": "r4",
+          "prompt": "Longueur de 32 bits en IPv4 ou de 128 bits en IPv6"
+        },
+        {
+          "id": "r5",
+          "prompt": "Longueur de 48 bits en Ethernet"
+        },
+        {
+          "id": "r6",
+          "prompt": "Longueur totale de 64 bits"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Adresse IP"
+        },
+        {
+          "id": "c1",
+          "text": "Adresse MAC"
+        },
+        {
+          "id": "c2",
+          "text": "Sans correspondance"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Figure dans le paquet de couche 3 → Adresse IP"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Figure dans le paquet de couche 3 → Adresse MAC"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Figure dans le paquet de couche 3 → Sans correspondance"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Figure dans la trame Ethernet de couche 2 → Adresse IP"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Figure dans la trame Ethernet de couche 2 → Adresse MAC"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Figure dans la trame Ethernet de couche 2 → Sans correspondance"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Comprend un identifiant d’organisation (OUI) pour une adresse Ethernet attribuée par un fabricant → Adresse IP"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Comprend un identifiant d’organisation (OUI) pour une adresse Ethernet attribuée par un fabricant → Adresse MAC"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Comprend un identifiant d’organisation (OUI) pour une adresse Ethernet attribuée par un fabricant → Sans correspondance"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Se lit comme un préfixe réseau suivi d’une partie hôte ou interface → Adresse IP"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Se lit comme un préfixe réseau suivi d’une partie hôte ou interface → Adresse MAC"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Se lit comme un préfixe réseau suivi d’une partie hôte ou interface → Sans correspondance"
+        },
+        {
+          "id": "r4=c0",
+          "text": "Longueur de 32 bits en IPv4 ou de 128 bits en IPv6 → Adresse IP"
+        },
+        {
+          "id": "r4=c1",
+          "text": "Longueur de 32 bits en IPv4 ou de 128 bits en IPv6 → Adresse MAC"
+        },
+        {
+          "id": "r4=c2",
+          "text": "Longueur de 32 bits en IPv4 ou de 128 bits en IPv6 → Sans correspondance"
+        },
+        {
+          "id": "r5=c0",
+          "text": "Longueur de 48 bits en Ethernet → Adresse IP"
+        },
+        {
+          "id": "r5=c1",
+          "text": "Longueur de 48 bits en Ethernet → Adresse MAC"
+        },
+        {
+          "id": "r5=c2",
+          "text": "Longueur de 48 bits en Ethernet → Sans correspondance"
+        },
+        {
+          "id": "r6=c0",
+          "text": "Longueur totale de 64 bits → Adresse IP"
+        },
+        {
+          "id": "r6=c1",
+          "text": "Longueur totale de 64 bits → Adresse MAC"
+        },
+        {
+          "id": "r6=c2",
+          "text": "Longueur totale de 64 bits → Sans correspondance"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c1",
+        "r3=c0",
+        "r4=c0",
+        "r5=c1",
+        "r6=c2"
+      ],
+      "note": "Choisis « Sans correspondance » pour une proposition à écarter."
     },
     {
       "id": "final036",
@@ -11255,6 +11585,45 @@ window.CCNA_FINAL_BANK = {
       ]
     },
     {
+      "id": "final067",
+      "entry": 67,
+      "source": 67,
+      "module": 4,
+      "topic": "Connecteurs réseau",
+      "title": "Quel connecteur est utilisé avec le câblage à paires torsadées dans un réseau local Ethernet?",
+      "explain": "Une liaison Ethernet sur paires torsadées utilise une fiche modulaire 8P8C, couramment appelée RJ45. Elle présente huit positions et huit contacts.",
+      "options": [
+        {
+          "id": "0",
+          "text": "Connecteur optique duplex LC",
+          "connector": "lc"
+        },
+        {
+          "id": "1",
+          "text": "Connecteur coaxial BNC",
+          "connector": "bnc"
+        },
+        {
+          "id": "2",
+          "text": "Connecteur optique duplex SC",
+          "connector": "sc"
+        },
+        {
+          "id": "3",
+          "text": "Connecteur Ethernet 8P8C (RJ45)",
+          "connector": "rj45"
+        },
+        {
+          "id": "4",
+          "text": "Connecteur téléphonique 6P4C",
+          "connector": "phone"
+        }
+      ],
+      "answer": [
+        "3"
+      ]
+    },
+    {
       "id": "final068",
       "entry": 68,
       "source": 68,
@@ -11647,6 +12016,209 @@ window.CCNA_FINAL_BANK = {
       ]
     },
     {
+      "id": "final080",
+      "entry": 80,
+      "source": 80,
+      "module": 3,
+      "topic": "Champs des couches OSI",
+      "title": "Faites correspondre le champ d’en-tête avec la couche appropriée du modèle OSI. (Toutes les options ne doivent pas être utilisées.)",
+      "explain": "Les champs Ethernet relèvent de la liaison de données, les champs IPv4 de la couche réseau et les champs TCP du transport. Les options de destination sont une extension de couche 3 propre à IPv6.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Adresse IPv4 de l’émetteur"
+        },
+        {
+          "id": "r1",
+          "prompt": "Port TCP du destinataire"
+        },
+        {
+          "id": "r2",
+          "prompt": "Options de destination d’IPv6"
+        },
+        {
+          "id": "r3",
+          "prompt": "FCS de la trame Ethernet"
+        },
+        {
+          "id": "r4",
+          "prompt": "En-tête LLC IEEE 802.2"
+        },
+        {
+          "id": "r5",
+          "prompt": "Compteur TTL d’IPv4"
+        },
+        {
+          "id": "r6",
+          "prompt": "Numéro ACK de TCP"
+        },
+        {
+          "id": "r7",
+          "prompt": "Adresse MAC de destination Ethernet"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Couche 3"
+        },
+        {
+          "id": "c1",
+          "text": "Couche 4"
+        },
+        {
+          "id": "c2",
+          "text": "Sans correspondance"
+        },
+        {
+          "id": "c3",
+          "text": "Couche 2"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Adresse IPv4 de l’émetteur → Couche 3"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Adresse IPv4 de l’émetteur → Couche 4"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Adresse IPv4 de l’émetteur → Sans correspondance"
+        },
+        {
+          "id": "r0=c3",
+          "text": "Adresse IPv4 de l’émetteur → Couche 2"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Port TCP du destinataire → Couche 3"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Port TCP du destinataire → Couche 4"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Port TCP du destinataire → Sans correspondance"
+        },
+        {
+          "id": "r1=c3",
+          "text": "Port TCP du destinataire → Couche 2"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Options de destination d’IPv6 → Couche 3"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Options de destination d’IPv6 → Couche 4"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Options de destination d’IPv6 → Sans correspondance"
+        },
+        {
+          "id": "r2=c3",
+          "text": "Options de destination d’IPv6 → Couche 2"
+        },
+        {
+          "id": "r3=c0",
+          "text": "FCS de la trame Ethernet → Couche 3"
+        },
+        {
+          "id": "r3=c1",
+          "text": "FCS de la trame Ethernet → Couche 4"
+        },
+        {
+          "id": "r3=c2",
+          "text": "FCS de la trame Ethernet → Sans correspondance"
+        },
+        {
+          "id": "r3=c3",
+          "text": "FCS de la trame Ethernet → Couche 2"
+        },
+        {
+          "id": "r4=c0",
+          "text": "En-tête LLC IEEE 802.2 → Couche 3"
+        },
+        {
+          "id": "r4=c1",
+          "text": "En-tête LLC IEEE 802.2 → Couche 4"
+        },
+        {
+          "id": "r4=c2",
+          "text": "En-tête LLC IEEE 802.2 → Sans correspondance"
+        },
+        {
+          "id": "r4=c3",
+          "text": "En-tête LLC IEEE 802.2 → Couche 2"
+        },
+        {
+          "id": "r5=c0",
+          "text": "Compteur TTL d’IPv4 → Couche 3"
+        },
+        {
+          "id": "r5=c1",
+          "text": "Compteur TTL d’IPv4 → Couche 4"
+        },
+        {
+          "id": "r5=c2",
+          "text": "Compteur TTL d’IPv4 → Sans correspondance"
+        },
+        {
+          "id": "r5=c3",
+          "text": "Compteur TTL d’IPv4 → Couche 2"
+        },
+        {
+          "id": "r6=c0",
+          "text": "Numéro ACK de TCP → Couche 3"
+        },
+        {
+          "id": "r6=c1",
+          "text": "Numéro ACK de TCP → Couche 4"
+        },
+        {
+          "id": "r6=c2",
+          "text": "Numéro ACK de TCP → Sans correspondance"
+        },
+        {
+          "id": "r6=c3",
+          "text": "Numéro ACK de TCP → Couche 2"
+        },
+        {
+          "id": "r7=c0",
+          "text": "Adresse MAC de destination Ethernet → Couche 3"
+        },
+        {
+          "id": "r7=c1",
+          "text": "Adresse MAC de destination Ethernet → Couche 4"
+        },
+        {
+          "id": "r7=c2",
+          "text": "Adresse MAC de destination Ethernet → Sans correspondance"
+        },
+        {
+          "id": "r7=c3",
+          "text": "Adresse MAC de destination Ethernet → Couche 2"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c2",
+        "r3=c3",
+        "r4=c3",
+        "r5=c0",
+        "r6=c1",
+        "r7=c3"
+      ],
+      "note": "Classe les champs de la trame Ethernet et des en-têtes IPv4/TCP. Un champ hors de ce périmètre va dans « Sans correspondance »."
+    },
+    {
       "id": "final081",
       "entry": 81,
       "source": 81,
@@ -11675,6 +12247,122 @@ window.CCNA_FINAL_BANK = {
       "answer": [
         "1"
       ]
+    },
+    {
+      "id": "final082",
+      "entry": 82,
+      "source": 82,
+      "module": 15,
+      "topic": "Modèles pair à pair",
+      "title": "Associez les affirmations suivantes aux modèles de réseau correspondants. (Les options ne sont pas toutes utilisées.)",
+      "explain": "Le modèle réseau décrit les rôles entre pairs. L’application met ce modèle en pratique avec une interface et des services logiciels.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Requiert une interface côté utilisateur"
+        },
+        {
+          "id": "r1",
+          "prompt": "Fonctionne sans machine dédiée au rôle de serveur"
+        },
+        {
+          "id": "r2",
+          "prompt": "S’appuie sur un processus qui fonctionne en arrière-plan"
+        },
+        {
+          "id": "r3",
+          "prompt": "Les pairs peuvent jouer le rôle de client ou de serveur selon la demande"
+        },
+        {
+          "id": "r4",
+          "prompt": "Chaque appareil est limité en permanence à un seul rôle"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Application pair à pair"
+        },
+        {
+          "id": "c1",
+          "text": "Réseau pair à pair"
+        },
+        {
+          "id": "c2",
+          "text": "Sans correspondance"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Requiert une interface côté utilisateur → Application pair à pair"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Requiert une interface côté utilisateur → Réseau pair à pair"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Requiert une interface côté utilisateur → Sans correspondance"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Fonctionne sans machine dédiée au rôle de serveur → Application pair à pair"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Fonctionne sans machine dédiée au rôle de serveur → Réseau pair à pair"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Fonctionne sans machine dédiée au rôle de serveur → Sans correspondance"
+        },
+        {
+          "id": "r2=c0",
+          "text": "S’appuie sur un processus qui fonctionne en arrière-plan → Application pair à pair"
+        },
+        {
+          "id": "r2=c1",
+          "text": "S’appuie sur un processus qui fonctionne en arrière-plan → Réseau pair à pair"
+        },
+        {
+          "id": "r2=c2",
+          "text": "S’appuie sur un processus qui fonctionne en arrière-plan → Sans correspondance"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Les pairs peuvent jouer le rôle de client ou de serveur selon la demande → Application pair à pair"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Les pairs peuvent jouer le rôle de client ou de serveur selon la demande → Réseau pair à pair"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Les pairs peuvent jouer le rôle de client ou de serveur selon la demande → Sans correspondance"
+        },
+        {
+          "id": "r4=c0",
+          "text": "Chaque appareil est limité en permanence à un seul rôle → Application pair à pair"
+        },
+        {
+          "id": "r4=c1",
+          "text": "Chaque appareil est limité en permanence à un seul rôle → Réseau pair à pair"
+        },
+        {
+          "id": "r4=c2",
+          "text": "Chaque appareil est limité en permanence à un seul rôle → Sans correspondance"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c0",
+        "r3=c1",
+        "r4=c2"
+      ],
+      "note": "Choisis « Sans correspondance » pour une proposition à écarter."
     },
     {
       "id": "final083",
@@ -12178,6 +12866,105 @@ window.CCNA_FINAL_BANK = {
       "answer": [
         "3"
       ]
+    },
+    {
+      "id": "final097",
+      "entry": 97,
+      "source": 97,
+      "module": 6,
+      "topic": "Topologies physique et logique",
+      "title": "Associez les éléments ci-dessous aux types de topologie correspondants. (Les options ne sont pas toutes utilisées.)",
+      "explain": "Un plan physique montre où se trouvent les appareils et les liens. Un plan logique décrit l’adressage et les relations réseau.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Adresse IPv4 d’un serveur"
+        },
+        {
+          "id": "r1",
+          "prompt": "Position d’un poste de travail dans une salle"
+        },
+        {
+          "id": "r2",
+          "prompt": "Prise USB d’un poste de travail"
+        },
+        {
+          "id": "r3",
+          "prompt": "Parcours des câbles entre les salles et les baies"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Topologie logique"
+        },
+        {
+          "id": "c1",
+          "text": "Topologie physique"
+        },
+        {
+          "id": "c2",
+          "text": "Sans correspondance"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Adresse IPv4 d’un serveur → Topologie logique"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Adresse IPv4 d’un serveur → Topologie physique"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Adresse IPv4 d’un serveur → Sans correspondance"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Position d’un poste de travail dans une salle → Topologie logique"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Position d’un poste de travail dans une salle → Topologie physique"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Position d’un poste de travail dans une salle → Sans correspondance"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Prise USB d’un poste de travail → Topologie logique"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Prise USB d’un poste de travail → Topologie physique"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Prise USB d’un poste de travail → Sans correspondance"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Parcours des câbles entre les salles et les baies → Topologie logique"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Parcours des câbles entre les salles et les baies → Topologie physique"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Parcours des câbles entre les salles et les baies → Sans correspondance"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c2",
+        "r3=c1"
+      ],
+      "note": "Choisis « Sans correspondance » pour une proposition à écarter."
     },
     {
       "id": "final098",
@@ -12693,6 +13480,144 @@ window.CCNA_FINAL_BANK = {
       ]
     },
     {
+      "id": "final113",
+      "entry": 113,
+      "source": 113,
+      "module": 14,
+      "topic": "Mécanismes TCP",
+      "title": "Associez les descriptions aux mécanismes TCP correspondants. (Les options ne doivent pas être toutes utilisées.)",
+      "explain": "La fenêtre règle le volume de données en vol. Les numéros de séquence et les ACK servent au suivi des octets et à la récupération en cas de perte.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Volume d’octets que le récepteur annonce pouvoir accepter"
+        },
+        {
+          "id": "r1",
+          "prompt": "Confirme les octets reçus et indique le prochain attendu"
+        },
+        {
+          "id": "r2",
+          "prompt": "Renvoie des données supposées perdues"
+        },
+        {
+          "id": "r3",
+          "prompt": "Permet de repérer une interruption dans la suite des octets"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Fenêtre de réception"
+        },
+        {
+          "id": "c1",
+          "text": "Accusé de réception"
+        },
+        {
+          "id": "c2",
+          "text": "Retransmission"
+        },
+        {
+          "id": "c3",
+          "text": "Numéro de séquence"
+        },
+        {
+          "id": "c4",
+          "text": "Somme de contrôle"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Volume d’octets que le récepteur annonce pouvoir accepter → Fenêtre de réception"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Volume d’octets que le récepteur annonce pouvoir accepter → Accusé de réception"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Volume d’octets que le récepteur annonce pouvoir accepter → Retransmission"
+        },
+        {
+          "id": "r0=c3",
+          "text": "Volume d’octets que le récepteur annonce pouvoir accepter → Numéro de séquence"
+        },
+        {
+          "id": "r0=c4",
+          "text": "Volume d’octets que le récepteur annonce pouvoir accepter → Somme de contrôle"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Confirme les octets reçus et indique le prochain attendu → Fenêtre de réception"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Confirme les octets reçus et indique le prochain attendu → Accusé de réception"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Confirme les octets reçus et indique le prochain attendu → Retransmission"
+        },
+        {
+          "id": "r1=c3",
+          "text": "Confirme les octets reçus et indique le prochain attendu → Numéro de séquence"
+        },
+        {
+          "id": "r1=c4",
+          "text": "Confirme les octets reçus et indique le prochain attendu → Somme de contrôle"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Renvoie des données supposées perdues → Fenêtre de réception"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Renvoie des données supposées perdues → Accusé de réception"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Renvoie des données supposées perdues → Retransmission"
+        },
+        {
+          "id": "r2=c3",
+          "text": "Renvoie des données supposées perdues → Numéro de séquence"
+        },
+        {
+          "id": "r2=c4",
+          "text": "Renvoie des données supposées perdues → Somme de contrôle"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Permet de repérer une interruption dans la suite des octets → Fenêtre de réception"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Permet de repérer une interruption dans la suite des octets → Accusé de réception"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Permet de repérer une interruption dans la suite des octets → Retransmission"
+        },
+        {
+          "id": "r3=c3",
+          "text": "Permet de repérer une interruption dans la suite des octets → Numéro de séquence"
+        },
+        {
+          "id": "r3=c4",
+          "text": "Permet de repérer une interruption dans la suite des octets → Somme de contrôle"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c2",
+        "r3=c3"
+      ]
+    },
+    {
       "id": "final114",
       "entry": 114,
       "source": 114,
@@ -12764,6 +13689,235 @@ window.CCNA_FINAL_BANK = {
       "answer": [
         "0",
         "5"
+      ]
+    },
+    {
+      "id": "final116",
+      "entry": 116,
+      "source": 116,
+      "module": 14,
+      "topic": "Transport des protocoles applicatifs",
+      "title": "Associez les protocoles d’application aux protocoles de transport corrects.",
+      "explain": "FTP, HTTP/1.1 et SMTP fonctionnent sur TCP. DHCP et TFTP emploient UDP. HTTP/3 utilise QUIC sur UDP, d’où la version indiquée ici.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "FTP"
+        },
+        {
+          "id": "r1",
+          "prompt": "HTTP/1.1"
+        },
+        {
+          "id": "r2",
+          "prompt": "SMTP"
+        },
+        {
+          "id": "r3",
+          "prompt": "DHCP"
+        },
+        {
+          "id": "r4",
+          "prompt": "TFTP"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "TCP"
+        },
+        {
+          "id": "c1",
+          "text": "UDP"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "FTP → TCP"
+        },
+        {
+          "id": "r0=c1",
+          "text": "FTP → UDP"
+        },
+        {
+          "id": "r1=c0",
+          "text": "HTTP/1.1 → TCP"
+        },
+        {
+          "id": "r1=c1",
+          "text": "HTTP/1.1 → UDP"
+        },
+        {
+          "id": "r2=c0",
+          "text": "SMTP → TCP"
+        },
+        {
+          "id": "r2=c1",
+          "text": "SMTP → UDP"
+        },
+        {
+          "id": "r3=c0",
+          "text": "DHCP → TCP"
+        },
+        {
+          "id": "r3=c1",
+          "text": "DHCP → UDP"
+        },
+        {
+          "id": "r4=c0",
+          "text": "TFTP → TCP"
+        },
+        {
+          "id": "r4=c1",
+          "text": "TFTP → UDP"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c0",
+        "r2=c0",
+        "r3=c1",
+        "r4=c1"
+      ]
+    },
+    {
+      "id": "final117",
+      "entry": 117,
+      "source": 117,
+      "module": 16,
+      "topic": "Fonctions de pare-feu",
+      "title": "Faire correspondre la fonction du pare-feu au type de protection contre les menaces qu’il fournit au réseau. (Les propositions ne doivent pas être toutes utilisées.)",
+      "explain": "Dans ce classement, le filtrage de paquets vise les adresses, le filtrage URL les ressources Web, le SPI l’état des connexions et le filtrage applicatif le service. Un pare-feu peut combiner ces critères.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Applique des règles fondées sur les adresses des équipements"
+        },
+        {
+          "id": "r1",
+          "prompt": "Autorise ou interdit des ressources Web en fonction de leur URL"
+        },
+        {
+          "id": "r2",
+          "prompt": "Bloque une connexion entrante non sollicitée en suivant l’état des sessions"
+        },
+        {
+          "id": "r3",
+          "prompt": "Classe le trafic par service applicatif, par exemple selon le port associé au service"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Filtrage de paquets"
+        },
+        {
+          "id": "c1",
+          "text": "Filtrage des URL"
+        },
+        {
+          "id": "c2",
+          "text": "Filtrage avec état (SPI)"
+        },
+        {
+          "id": "c3",
+          "text": "Filtrage des applications"
+        },
+        {
+          "id": "c4",
+          "text": "Traduction d’adresses (NAT)"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Applique des règles fondées sur les adresses des équipements → Filtrage de paquets"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Applique des règles fondées sur les adresses des équipements → Filtrage des URL"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Applique des règles fondées sur les adresses des équipements → Filtrage avec état (SPI)"
+        },
+        {
+          "id": "r0=c3",
+          "text": "Applique des règles fondées sur les adresses des équipements → Filtrage des applications"
+        },
+        {
+          "id": "r0=c4",
+          "text": "Applique des règles fondées sur les adresses des équipements → Traduction d’adresses (NAT)"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Autorise ou interdit des ressources Web en fonction de leur URL → Filtrage de paquets"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Autorise ou interdit des ressources Web en fonction de leur URL → Filtrage des URL"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Autorise ou interdit des ressources Web en fonction de leur URL → Filtrage avec état (SPI)"
+        },
+        {
+          "id": "r1=c3",
+          "text": "Autorise ou interdit des ressources Web en fonction de leur URL → Filtrage des applications"
+        },
+        {
+          "id": "r1=c4",
+          "text": "Autorise ou interdit des ressources Web en fonction de leur URL → Traduction d’adresses (NAT)"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Bloque une connexion entrante non sollicitée en suivant l’état des sessions → Filtrage de paquets"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Bloque une connexion entrante non sollicitée en suivant l’état des sessions → Filtrage des URL"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Bloque une connexion entrante non sollicitée en suivant l’état des sessions → Filtrage avec état (SPI)"
+        },
+        {
+          "id": "r2=c3",
+          "text": "Bloque une connexion entrante non sollicitée en suivant l’état des sessions → Filtrage des applications"
+        },
+        {
+          "id": "r2=c4",
+          "text": "Bloque une connexion entrante non sollicitée en suivant l’état des sessions → Traduction d’adresses (NAT)"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Classe le trafic par service applicatif, par exemple selon le port associé au service → Filtrage de paquets"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Classe le trafic par service applicatif, par exemple selon le port associé au service → Filtrage des URL"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Classe le trafic par service applicatif, par exemple selon le port associé au service → Filtrage avec état (SPI)"
+        },
+        {
+          "id": "r3=c3",
+          "text": "Classe le trafic par service applicatif, par exemple selon le port associé au service → Filtrage des applications"
+        },
+        {
+          "id": "r3=c4",
+          "text": "Classe le trafic par service applicatif, par exemple selon le port associé au service → Traduction d’adresses (NAT)"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c2",
+        "r3=c3"
       ]
     },
     {
@@ -13070,6 +14224,170 @@ window.CCNA_FINAL_BANK = {
       ]
     },
     {
+      "id": "final127",
+      "entry": 127,
+      "source": 127,
+      "module": 6,
+      "topic": "Champs de trame",
+      "title": "Faites correspondre chaque type de champ de trame à sa fonction. (Les options ne sont pas toutes utilisées.)",
+      "explain": "La trame Ethernet comporte des éléments de délimitation, des adresses, une indication de protocole et un contrôle d’erreurs. Les trames de contrôle constituent un cas distinct.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Détecte une altération pendant le transport de la trame"
+        },
+        {
+          "id": "r1",
+          "prompt": "Indique un service de régulation du flux"
+        },
+        {
+          "id": "r2",
+          "prompt": "Identifie les équipements source et destinataire"
+        },
+        {
+          "id": "r3",
+          "prompt": "Signale l’arrivée du premier champ utile de la trame"
+        },
+        {
+          "id": "r4",
+          "prompt": "Identifie le protocole de couche 3 encapsulé"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Contrôle d’erreurs"
+        },
+        {
+          "id": "c1",
+          "text": "Sans correspondance"
+        },
+        {
+          "id": "c2",
+          "text": "Adressage"
+        },
+        {
+          "id": "c3",
+          "text": "Début de trame"
+        },
+        {
+          "id": "c4",
+          "text": "Type de protocole"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Détecte une altération pendant le transport de la trame → Contrôle d’erreurs"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Détecte une altération pendant le transport de la trame → Sans correspondance"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Détecte une altération pendant le transport de la trame → Adressage"
+        },
+        {
+          "id": "r0=c3",
+          "text": "Détecte une altération pendant le transport de la trame → Début de trame"
+        },
+        {
+          "id": "r0=c4",
+          "text": "Détecte une altération pendant le transport de la trame → Type de protocole"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Indique un service de régulation du flux → Contrôle d’erreurs"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Indique un service de régulation du flux → Sans correspondance"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Indique un service de régulation du flux → Adressage"
+        },
+        {
+          "id": "r1=c3",
+          "text": "Indique un service de régulation du flux → Début de trame"
+        },
+        {
+          "id": "r1=c4",
+          "text": "Indique un service de régulation du flux → Type de protocole"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Identifie les équipements source et destinataire → Contrôle d’erreurs"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Identifie les équipements source et destinataire → Sans correspondance"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Identifie les équipements source et destinataire → Adressage"
+        },
+        {
+          "id": "r2=c3",
+          "text": "Identifie les équipements source et destinataire → Début de trame"
+        },
+        {
+          "id": "r2=c4",
+          "text": "Identifie les équipements source et destinataire → Type de protocole"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Signale l’arrivée du premier champ utile de la trame → Contrôle d’erreurs"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Signale l’arrivée du premier champ utile de la trame → Sans correspondance"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Signale l’arrivée du premier champ utile de la trame → Adressage"
+        },
+        {
+          "id": "r3=c3",
+          "text": "Signale l’arrivée du premier champ utile de la trame → Début de trame"
+        },
+        {
+          "id": "r3=c4",
+          "text": "Signale l’arrivée du premier champ utile de la trame → Type de protocole"
+        },
+        {
+          "id": "r4=c0",
+          "text": "Identifie le protocole de couche 3 encapsulé → Contrôle d’erreurs"
+        },
+        {
+          "id": "r4=c1",
+          "text": "Identifie le protocole de couche 3 encapsulé → Sans correspondance"
+        },
+        {
+          "id": "r4=c2",
+          "text": "Identifie le protocole de couche 3 encapsulé → Adressage"
+        },
+        {
+          "id": "r4=c3",
+          "text": "Identifie le protocole de couche 3 encapsulé → Début de trame"
+        },
+        {
+          "id": "r4=c4",
+          "text": "Identifie le protocole de couche 3 encapsulé → Type de protocole"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c2",
+        "r3=c3",
+        "r4=c4"
+      ],
+      "note": "Choisis « Sans correspondance » pour une proposition à écarter."
+    },
+    {
       "id": "final128",
       "entry": 128,
       "source": 128,
@@ -13291,6 +14609,105 @@ window.CCNA_FINAL_BANK = {
       ]
     },
     {
+      "id": "final135",
+      "entry": 135,
+      "source": 24,
+      "module": 6,
+      "topic": "Lecture d’un diagramme réseau",
+      "title": "Faites correspondre chaque élément au type de diagramme de topologie sur lequel il est généralement identifié. (Toutes les options ne sont pas utilisées.)",
+      "explain": "L’adresse décrit une propriété logique. La place d’un poste et le chemin d’un câble sont des propriétés physiques du réseau.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Adresse réseau configurée sur un serveur"
+        },
+        {
+          "id": "r1",
+          "prompt": "Place occupée par un ordinateur dans la salle de cours"
+        },
+        {
+          "id": "r2",
+          "prompt": "Connecteur USB local à un poste"
+        },
+        {
+          "id": "r3",
+          "prompt": "Itinéraire d’un câble des salles vers le local de brassage"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Topologie logique"
+        },
+        {
+          "id": "c1",
+          "text": "Topologie physique"
+        },
+        {
+          "id": "c2",
+          "text": "Sans correspondance"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Adresse réseau configurée sur un serveur → Topologie logique"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Adresse réseau configurée sur un serveur → Topologie physique"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Adresse réseau configurée sur un serveur → Sans correspondance"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Place occupée par un ordinateur dans la salle de cours → Topologie logique"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Place occupée par un ordinateur dans la salle de cours → Topologie physique"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Place occupée par un ordinateur dans la salle de cours → Sans correspondance"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Connecteur USB local à un poste → Topologie logique"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Connecteur USB local à un poste → Topologie physique"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Connecteur USB local à un poste → Sans correspondance"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Itinéraire d’un câble des salles vers le local de brassage → Topologie logique"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Itinéraire d’un câble des salles vers le local de brassage → Topologie physique"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Itinéraire d’un câble des salles vers le local de brassage → Sans correspondance"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c2",
+        "r3=c1"
+      ],
+      "note": "Choisis « Sans correspondance » pour une proposition à écarter."
+    },
+    {
       "id": "final136",
       "entry": 136,
       "source": 25,
@@ -13358,6 +14775,170 @@ window.CCNA_FINAL_BANK = {
       "answer": [
         "0"
       ]
+    },
+    {
+      "id": "final138",
+      "entry": 138,
+      "source": 58,
+      "module": 16,
+      "topic": "Menaces dans les locaux techniques",
+      "title": "Associez le type de menace à la cause. (Toutes les options ne sont pas utilisées.)",
+      "explain": "Un accès non autorisé est une menace de sécurité distincte des quatre familles de risques physiques proposées dans cet exercice.",
+      "kind": "matching",
+      "matches": [
+        {
+          "id": "r0",
+          "prompt": "Manipulation sans protection antistatique ou absence de pièces de rechange"
+        },
+        {
+          "id": "r1",
+          "prompt": "Accès non autorisé entraînant la perte de données"
+        },
+        {
+          "id": "r2",
+          "prompt": "Chaleur excessive ou taux d’humidité inadéquat"
+        },
+        {
+          "id": "r3",
+          "prompt": "Dommage physique sur un serveur, un commutateur ou ses câbles"
+        },
+        {
+          "id": "r4",
+          "prompt": "Surtension, baisse de tension ou coupure secteur"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c0",
+          "text": "Maintenance"
+        },
+        {
+          "id": "c1",
+          "text": "Sans correspondance"
+        },
+        {
+          "id": "c2",
+          "text": "Environnement"
+        },
+        {
+          "id": "c3",
+          "text": "Matériel"
+        },
+        {
+          "id": "c4",
+          "text": "Alimentation électrique"
+        }
+      ],
+      "options": [
+        {
+          "id": "r0=c0",
+          "text": "Manipulation sans protection antistatique ou absence de pièces de rechange → Maintenance"
+        },
+        {
+          "id": "r0=c1",
+          "text": "Manipulation sans protection antistatique ou absence de pièces de rechange → Sans correspondance"
+        },
+        {
+          "id": "r0=c2",
+          "text": "Manipulation sans protection antistatique ou absence de pièces de rechange → Environnement"
+        },
+        {
+          "id": "r0=c3",
+          "text": "Manipulation sans protection antistatique ou absence de pièces de rechange → Matériel"
+        },
+        {
+          "id": "r0=c4",
+          "text": "Manipulation sans protection antistatique ou absence de pièces de rechange → Alimentation électrique"
+        },
+        {
+          "id": "r1=c0",
+          "text": "Accès non autorisé entraînant la perte de données → Maintenance"
+        },
+        {
+          "id": "r1=c1",
+          "text": "Accès non autorisé entraînant la perte de données → Sans correspondance"
+        },
+        {
+          "id": "r1=c2",
+          "text": "Accès non autorisé entraînant la perte de données → Environnement"
+        },
+        {
+          "id": "r1=c3",
+          "text": "Accès non autorisé entraînant la perte de données → Matériel"
+        },
+        {
+          "id": "r1=c4",
+          "text": "Accès non autorisé entraînant la perte de données → Alimentation électrique"
+        },
+        {
+          "id": "r2=c0",
+          "text": "Chaleur excessive ou taux d’humidité inadéquat → Maintenance"
+        },
+        {
+          "id": "r2=c1",
+          "text": "Chaleur excessive ou taux d’humidité inadéquat → Sans correspondance"
+        },
+        {
+          "id": "r2=c2",
+          "text": "Chaleur excessive ou taux d’humidité inadéquat → Environnement"
+        },
+        {
+          "id": "r2=c3",
+          "text": "Chaleur excessive ou taux d’humidité inadéquat → Matériel"
+        },
+        {
+          "id": "r2=c4",
+          "text": "Chaleur excessive ou taux d’humidité inadéquat → Alimentation électrique"
+        },
+        {
+          "id": "r3=c0",
+          "text": "Dommage physique sur un serveur, un commutateur ou ses câbles → Maintenance"
+        },
+        {
+          "id": "r3=c1",
+          "text": "Dommage physique sur un serveur, un commutateur ou ses câbles → Sans correspondance"
+        },
+        {
+          "id": "r3=c2",
+          "text": "Dommage physique sur un serveur, un commutateur ou ses câbles → Environnement"
+        },
+        {
+          "id": "r3=c3",
+          "text": "Dommage physique sur un serveur, un commutateur ou ses câbles → Matériel"
+        },
+        {
+          "id": "r3=c4",
+          "text": "Dommage physique sur un serveur, un commutateur ou ses câbles → Alimentation électrique"
+        },
+        {
+          "id": "r4=c0",
+          "text": "Surtension, baisse de tension ou coupure secteur → Maintenance"
+        },
+        {
+          "id": "r4=c1",
+          "text": "Surtension, baisse de tension ou coupure secteur → Sans correspondance"
+        },
+        {
+          "id": "r4=c2",
+          "text": "Surtension, baisse de tension ou coupure secteur → Environnement"
+        },
+        {
+          "id": "r4=c3",
+          "text": "Surtension, baisse de tension ou coupure secteur → Matériel"
+        },
+        {
+          "id": "r4=c4",
+          "text": "Surtension, baisse de tension ou coupure secteur → Alimentation électrique"
+        }
+      ],
+      "answer": [
+        "r0=c0",
+        "r1=c1",
+        "r2=c2",
+        "r3=c3",
+        "r4=c4"
+      ],
+      "note": "Choisis « Sans correspondance » pour une proposition à écarter."
     },
     {
       "id": "final139",
@@ -14796,6 +16377,19 @@ function renderSupport(q){
  return q.supportSVG?`<figure class="question-exhibit">${q.supportSVG}<figcaption>${esc(q.supportCaption||"Schéma redessiné d’après la capture fournie, avec les mêmes données.")}</figcaption></figure>`:'';
 }
 const sourceNumber=q=>q.source+(q.variant?' · '+q.variant:'');
+function renderConnector(option,locked){
+ const face=option.connector;
+ const labels={
+  lc:'Deux embouts étroits côte à côte, avec deux ferrules rondes et des languettes au-dessus',
+  bnc:'Embout métallique circulaire avec une broche centrale',
+  sc:'Deux embouts optiques carrés côte à côte, avec une ferrule ronde chacun',
+  rj45:'Fiche modulaire rectangulaire avec loquet et huit contacts métalliques côte à côte',
+  phone:'Fiche modulaire étroite avec loquet, six positions et quatre contacts métalliques'
+ };
+ const contacts=face==='rj45'?8:6;
+ const detail=['rj45','phone'].includes(face)?`<span class="connector-contacts">${'<i></i>'.repeat(contacts)}</span><i class="connector-latch"></i>`:'<i></i><i></i>';
+ return `<span class="connector-option"><span class="connector-face ${face}" role="img" aria-label="${esc(labels[face])}">${detail}</span>${locked?`<span>${esc(option.text)}</span>`:''}</span>`;
+}
 function renderAnswers(q,sel,locked){
  if(q.kind==='matching'){
   const rows=[...new Set(session.order[q.id].map(id=>id.split('=')[0]))];
@@ -14804,14 +16398,14 @@ function renderAnswers(q,sel,locked){
    return `<label class="match-row ${locked?(ok?'match-good':'match-bad'):''}"><span>${esc(row.prompt)}</span><select data-match="${rid}" aria-label="Associer : ${esc(row.prompt)}" ${locked?'disabled':''}><option value="">Choisir une réponse…</option>${session.order[q.id].filter(id=>id.startsWith(rid+'=')).map(id=>{const cid=id.split('=')[1],choice=q.choices.find(c=>c.id===cid);return `<option value="${cid}" ${value===id?'selected':''}>${esc(choice.text)}</option>`;}).join('')}</select>${locked?`<small>${ok?'✓ Correct':`↗ ${esc(q.choices.find(c=>c.id===correctId.split('=')[1]).text)}`}</small>`:''}</label>`;
   }).join('')}</div>`;
  }
- return `<p class="question-type">${q.answer.length>1?`<b>${q.answer.length} réponses attendues.</b> Sélectionne toutes les bonnes propositions.`:'Une seule réponse attendue.'}</p><div class="answers" role="${q.answer.length>1?'group':'radiogroup'}" aria-label="Propositions">${session.order[q.id].map((oid,i)=>{const opt=q.options.find(o=>o.id===oid),chosen=sel.includes(oid),isRight=acceptedIds(q).includes(oid);return `<button type="button" class="option ${chosen?'selected':''} ${locked&&isRight?'correct':''} ${locked&&chosen&&!isRight?'wrong':''}" data-option="${oid}" role="${q.answer.length>1?'checkbox':'radio'}" aria-checked="${chosen}" ${locked?'disabled':''}><span class="option-letter">${String.fromCharCode(65+i)}</span><span>${esc(opt.text)}</span>${locked&&(isRight||chosen)?`<span class="option-state">${isRight?'✓ Correct':'✕'}</span>`:''}</button>`;}).join('')}</div>`;
+ return `<p class="question-type">${q.answer.length>1?`<b>${q.answer.length} réponses attendues.</b> Sélectionne toutes les bonnes propositions.`:'Une seule réponse attendue.'}</p><div class="answers" role="${q.answer.length>1?'group':'radiogroup'}" aria-label="Propositions">${session.order[q.id].map((oid,i)=>{const opt=q.options.find(o=>o.id===oid),chosen=sel.includes(oid),isRight=acceptedIds(q).includes(oid);return `<button type="button" class="option ${chosen?'selected':''} ${locked&&isRight?'correct':''} ${locked&&chosen&&!isRight?'wrong':''}" data-option="${oid}" role="${q.answer.length>1?'checkbox':'radio'}" aria-checked="${chosen}" ${locked?'disabled':''}><span class="option-letter">${String.fromCharCode(65+i)}</span>${opt.connector?renderConnector(opt,locked):`<span>${esc(opt.text)}</span>`}${locked&&(isRight||chosen)?`<span class="option-state">${isRight?'✓ Correct':'✕'}</span>`:''}</button>`;}).join('')}</div>`;
 }
 
 function renderCoverage(bank){
  const excluded=bank.excluded||[],all=[...bank.questions.map(q=>({...q,ready:true})),...excluded.map(q=>({...q,ready:false}))].sort((a,b)=>(a.entry??a.source)-(b.entry??b.source));
  const isFinal=bank===finalBank;
  const status=excluded.length?(isFinal?`${excluded.length} questions à compléter avec leur capture.`:'Activité Packet Tracer retirée.'):'';
- const provenance=isFinal?'Les énoncés et les choix du fichier fourni sont repris mot pour mot. Les associations sont interactives. Le corrigé et les illustrations ont été vérifiés sur la page de référence.':bank.verbatimTextChoices?'Les énoncés et les choix présents dans le fichier sont repris mot pour mot. Les associations disponibles seulement en image sont adaptées au format interactif.':bank.id==='8-10'?'Les énoncés des fichiers fournis sont repris mot pour mot. Les associations sont interactives et les corrigés expliqués.':'Les exercices suivent les données et les réponses de la page fournie. Les énoncés et explications sont reformulés. Les associations sont interactives et les supports redessinés.';
+ const provenance=isFinal?'Les énoncés et les choix du fichier fourni sont repris mot pour mot. Les exercices illustrés absents du fichier ont été recréés sous forme d’associations interactives ou de schémas. La page de référence a servi à vérifier le corrigé.':bank.verbatimTextChoices?'Les énoncés et les choix présents dans le fichier sont repris mot pour mot. Les associations disponibles seulement en image sont adaptées au format interactif.':bank.id==='8-10'?'Les énoncés des fichiers fournis sont repris mot pour mot. Les associations sont interactives et les corrigés expliqués.':'Les exercices suivent les données et les réponses de la page fournie. Les énoncés et explications sont reformulés. Les associations sont interactives et les supports redessinés.';
  return `<p><b>${bank.label} : ${bank.questions.length} exercices jouables sur ${all.length} ${isFinal?'entrées, variantes comprises':'numéros de référence'}.</b> ${provenance} ${status}</p><p><a href="${bank.sourceURL}" target="_blank" rel="noopener">Consulter la page de référence</a></p><div class="coverage-list">${all.map(q=>`<details><summary><span class="source-number">N° ${esc(sourceNumber(q))}</span><span>${esc(q.title)}</span><b class="coverage-state ${q.ready?'':'pending'}">${q.ready?'Prêt':isFinal?'À compléter':'Retirée'}</b></summary><p>${q.ready?(q.note?esc(q.note):'Question disponible avec correction.') : esc(q.reason)}</p>${q.ready?renderSupport(q):''}</details>`).join('')}</div>`;
 }
 
